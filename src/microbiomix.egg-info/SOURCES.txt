@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/microbiomix/__init__.py
+src/microbiomix/core.py
+src/microbiomix.egg-info/PKG-INFO
+src/microbiomix.egg-info/SOURCES.txt
+src/microbiomix.egg-info/dependency_links.txt
+src/microbiomix.egg-info/requires.txt
+src/microbiomix.egg-info/top_level.txt
+tests/test_phase1.py
